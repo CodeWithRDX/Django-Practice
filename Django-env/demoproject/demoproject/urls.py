@@ -24,4 +24,7 @@ urlpatterns = [
     path('about/', views.about),
     path('contact/', views.contact),
     path('student/<str:name>/', views.student,),
+    path('check/<int:num>/', views.check),
+    path('adult/<int:age>/', views.adult),
+    path('query/', views.query),
 ]
